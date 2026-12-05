@@ -1,0 +1,6 @@
+{
+  "paper": "BLOCK-01",
+  "stock": {"width": 10, "height": 10, "grain": "y"},
+  "artwork": {"left": 1, "top": 6, "right": 3, "bottom": 8},
+  "margins": {"left": 1, "top": 1, "right": 1, "bottom": 1}
+}

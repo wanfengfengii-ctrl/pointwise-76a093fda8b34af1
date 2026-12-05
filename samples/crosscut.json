@@ -1,0 +1,10 @@
+{
+  "paper": "BLOCK-01",
+  "notice": {"vertical_mark": "X", "vertical_mm": 4, "horizontal_mark": "Y", "horizontal_mm": 5, "point_x": 1, "point_y": 7},
+  "trim": {"axis": "y", "mm": 9},
+  "window": {"opening": [1, 1, 3, 3], "margins": [1, 1, 1, 1], "grain": "y", "orientation": 0},
+  "reports": {
+    "full_x": {"cut_mark": "X", "x0": 4, "y0": 0, "x1": 4, "y1": 10},
+    "lower_x": {"cut_mark": "X", "x0": 4, "y0": 5, "x1": 4, "y1": 10}
+  }
+}
